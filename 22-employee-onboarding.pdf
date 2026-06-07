@@ -1,0 +1,1616 @@
+
+<!DOCTYPE html>
+<html lang="en" data-share-this-url="https://platform-api.sharethis.com/js/sharethis.js#property=5c80187e9fbe5a00170779fa&amp;product=inline-share-buttons" data-use-one-trust="true"
+    class="theme-sk">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    
+<title>Sage Reference - The Sage Handbook of Human Resource Development -  Employee Onboarding</title>
+<meta name="robots" content="noarchive">
+<meta name="description" content="&lt;p&gt;The Sage Handbook of Human Resource Development offers a comprehensive exploration of the evolving landscape of HRD, serving as both an orientation to the pr">
+<meta name="keywords" content="job design,organizations,recruitment">
+<link rel="canonical" href="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding" />
+
+<meta name="citation_xml_url" content="https://sk.sagepub.com/xml/the-sage-handbook-of-human-resource-development/content.xml">
+
+    <meta name="citation_publisher" content="Sage Publications Ltd">
+
+        <meta name="citation_author" content="Tonette S.Rocco">
+        <meta name="citation_author" content="Michael LaneMorris">
+        <meta name="citation_author" content="Rob F.Poell">
+        <meta name="citation_author" content="Michael Kirchner">
+        <meta name="citation_author" content="Susan Yelich Biniecki">
+
+    <meta name="citation_title" content=" Employee Onboarding">
+    <meta name="citation_inbook_title" content="The Sage Handbook of Human Resource Development">
+
+<meta name="citation_publication_date" content="2024">
+
+
+
+    <meta name="citation_online_date" content="2024/11/22">
+    <meta name="citation_doi" content="10.4135/9781529674088">
+
+    <meta name="citation_pdf_url" content="https://sk.sagepub.com/hnbk/edvol/download/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding.pdf">
+<meta name="citation_language" content="en">
+
+        <meta name="citation_keywords" content="job design">
+        <meta name="citation_keywords" content="organizations">
+        <meta name="citation_keywords" content="recruitment">
+
+        <meta name="citation_keywords" content="Human Resource Management (general)">
+        <meta name="citation_keywords" content="Human Resource Development">
+
+<meta name="citation_isbn" content="9781529674088">
+
+
+
+        <meta name="theme-color" content="#630361">
+
+    
+    <script>
+        window.useOnThisPageRedesign = true;
+        window.platformIdentifier = 'sk';
+    </script>
+    <script type="module" src="https://stscpextprdwestus001.blob.core.windows.net/assets/sk/js/skipLink.BdjJVoVp.js"></script>
+    <link rel="preload" as="script" href="https://header.sagepub.com/js/universal-header.js" />
+    <script rel="preload" type="module" href="https://stscpextprdwestus001.blob.core.windows.net/assets/sk/js/site.BBrsY8Zs.js"></script>
+    <script async type="text/javascript" fetchpriority="high" src="https://header.sagepub.com/js/universal-header.js"></script>
+
+
+        
+
+<script type="text/javascript">
+    // Google Data Layer
+
+    //initialise the data layer in javascript using JSON notation
+    var dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        'site': {
+            'environment': 'live',
+            'platform': 'web',
+        },
+        'user': {
+
+            'authentication': 'false',
+            'login': 'false',
+                    }
+        });
+
+    //Static GA
+    window.dataLayer.push(
+        {
+            'event': 'module-load',
+            'module': [
+                {
+                    'name': 'cross-product-footer',
+                    'position': 'footer',
+                    'items': [
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-cqlibrary',
+                            'position': '1'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-dataplanet',
+                            'position': '2'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-leanlibrary',
+                            'position': '3'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-journals',
+                            'position': '4'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-srm',
+                            'position': '5'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-sagestats',
+                            'position': '6'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-sagecampus',
+                            'position': '7'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-sk',
+                            'position': '8'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-sk-video',
+                            'position': '9'
+                        },
+                        {
+                            'type': 'NV',
+                            'action': 'click',
+                            'name': 'cross-product-footer-sbc',
+                            'position': '10'
+                        }
+                    ]
+                },
+                {
+                    'name': 'user-features',
+                    'position': 'top-right',
+                    'items': [
+                        {
+                            'type': 'UF',
+                            'action': 'citation',
+                            'name': 'cite-now',
+                            'position': ''
+                        },
+                        {
+                            'type': 'UF',
+                            'action': 'save',
+                            'name': 'add-to-my-list-select',
+                            'position': ''
+                        },
+                        {
+                            'type': 'UF',
+                            'action': 'share',
+                            'name': 'share-select',
+                            'position': ''
+                        },
+                        {
+                            'type': 'UF',
+                            'action': 'embed',
+                            'name': 'embed-select',
+                            'position': ''
+                        },
+                        {
+                            'type': 'UF',
+                            'action': 'text-size',
+                            'name': 'text-size-select',
+                            'position': ''
+                        },
+                        {
+                            'type': 'UF',
+                            'action': 'link-select',
+                            'name': 'link-select',
+                            'position': ''
+                        },
+                    ]
+                },]
+        });
+
+    window.dataLayer.push({
+        'adblocker': true
+    });
+
+    // /Google Data Layer
+
+    if (true || document.cookie.indexOf('cookieconsent_status') >= 0) {
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    '//analytics.sagepub.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-N4D6SB');
+    }
+</script>
+
+
+
+
+        
+<script src="https://cdn-ukwest.onetrust.com/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="01903b90-3e97-7898-87a2-6ece9db5ebc6"></script>
+
+<!--Run Script (the contents of this function ensures that cookies are removed if consent is withdrawn)-->
+<script type="text/javascript">
+    function OptanonWrapper() {
+        // Get initial OnetrustActiveGroups ids
+        if (typeof OptanonWrapperCount == "undefined") {
+            otGetInitialGrps();
+        }
+
+        //Delete cookies
+        otDeleteCookie(otIniGrps);
+
+        // Assign OnetrustActiveGroups to custom variable
+        function otGetInitialGrps() {
+            OptanonWrapperCount = '';
+            otIniGrps = OnetrustActiveGroups;
+            // console.log("otGetInitialGrps", otIniGrps)
+        }
+
+        function otDeleteCookie(iniOptGrpId) {
+            var otDomainGrps = JSON.parse(JSON.stringify(Optanon.GetDomainData().Groups));
+            var otDeletedGrpIds = otGetInactiveId(iniOptGrpId, OnetrustActiveGroups);
+            if (otDeletedGrpIds.length != 0 && otDomainGrps.length != 0) {
+                for (var i = 0; i < otDomainGrps.length; i++) {
+                    //Check if CustomGroupId matches
+                    if (otDomainGrps[i]['CustomGroupId'] != '' && otDeletedGrpIds.includes(otDomainGrps[i]['CustomGroupId'])) {
+                        for (var j = 0; j < otDomainGrps[i]['Cookies'].length; j++) {
+                            // console.log("otDeleteCookie",otDomainGrps[i]['Cookies'][j]['Name'])
+                            //Delete cookie
+                            eraseCookie(otDomainGrps[i]['Cookies'][j]['Name']);
+                        }
+                    }
+
+                    //Check if Hostid matches
+                    if (otDomainGrps[i]['Hosts'].length != 0) {
+                        for (var j = 0; j < otDomainGrps[i]['Hosts'].length; j++) {
+                            //Check if HostId presents in the deleted list and cookie array is not blank
+                            if (otDeletedGrpIds.includes(otDomainGrps[i]['Hosts'][j]['HostId']) && otDomainGrps[i]['Hosts'][j]['Cookies'].length != 0) {
+                                for (var k = 0; k < otDomainGrps[i]['Hosts'][j]['Cookies'].length; k++) {
+                                    //Delete cookie
+                                    eraseCookie(otDomainGrps[i]['Hosts'][j]['Cookies'][k]['Name']);
+                                }
+                            }
+                        }
+                    }
+
+                }
+            }
+            otGetInitialGrps(); //Reassign new group ids
+        }
+
+        //Get inactive ids
+        function otGetInactiveId(customIniId, otActiveGrp) {
+            //Initial OnetrustActiveGroups
+            // console.log("otGetInactiveId",customIniId)
+            customIniId = customIniId.split(",");
+            customIniId = customIniId.filter(Boolean);
+
+            //After action OnetrustActiveGroups
+            otActiveGrp = otActiveGrp.split(",");
+            otActiveGrp = otActiveGrp.filter(Boolean);
+
+            var result = [];
+            for (var i = 0; i < customIniId.length; i++) {
+                if (otActiveGrp.indexOf(customIniId[i]) <= -1) {
+                    result.push(customIniId[i]);
+                }
+            }
+            return result;
+        }
+
+        //Delete cookie
+        function eraseCookie(name) {
+            //Delete root path cookies
+            domainName = window.location.hostname;
+            document.cookie = name + '=; Max-Age=-99999999; Path=/;Domain=' + domainName;
+            document.cookie = name + '=; Max-Age=-99999999; Path=/;';
+
+            //Delete LSO incase LSO being used, cna be commented out.
+            localStorage.removeItem(name);
+
+            //Check for the current path of the page
+            pathArray = window.location.pathname.split('/');
+            //Loop through path hierarchy and delete potential cookies at each path.
+            for (var i = 0; i < pathArray.length; i++) {
+                if (pathArray[i]) {
+                    //Build the path string from the Path Array e.g /site/login
+                    var currentPath = pathArray.slice(0, i + 1).join('/');
+                    document.cookie = name + '=; Max-Age=-99999999; Path=' + currentPath + ';Domain=' + domainName;
+                    document.cookie = name + '=; Max-Age=-99999999; Path=' + currentPath + ';';
+                    //Maybe path has a trailing slash!
+                    document.cookie = name + '=; Max-Age=-99999999; Path=' + currentPath + '/;Domain=' + domainName;
+                    document.cookie = name + '=; Max-Age=-99999999; Path=' + currentPath + '/;';
+
+
+                }
+            }
+
+        }
+    }
+</script>
+
+    <script type="text/plain" class="optanon-category-C0002">!function(T,l,y){var S=T.location,k="script",D="instrumentationKey",C="ingestionendpoint",I="disableExceptionTracking",E="ai.device.",b="toLowerCase",w="crossOrigin",N="POST",e="appInsightsSDK",t=y.name||"appInsights";(y.name||T[e])&&(T[e]=t);var n=T[t]||function(d){var g=!1,f=!1,m={initialize:!0,queue:[],sv:"5",version:2,config:d};function v(e,t){var n={},a="Browser";return n[E+"id"]=a[b](),n[E+"type"]=a,n["ai.operation.name"]=S&&S.pathname||"_unknown_",n["ai.internal.sdkVersion"]="javascript:snippet_"+(m.sv||m.version),{time:function(){var e=new Date;function t(e){var t=""+e;return 1===t.length&&(t="0"+t),t}return e.getUTCFullYear()+"-"+t(1+e.getUTCMonth())+"-"+t(e.getUTCDate())+"T"+t(e.getUTCHours())+":"+t(e.getUTCMinutes())+":"+t(e.getUTCSeconds())+"."+((e.getUTCMilliseconds()/1e3).toFixed(3)+"").slice(2,5)+"Z"}(),iKey:e,name:"Microsoft.ApplicationInsights."+e.replace(/-/g,"")+"."+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var h=d.url||y.src;if(h){function a(e){var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var e={},t=d.connectionString;if(t)for(var n=t.split(";"),a=0;a<n.length;a++){var i=n[a].split("=");2===i.length&&(e[i[0][b]()]=i[1])}if(!e[C]){var r=e.endpointsuffix,o=r?e.location:null;e[C]="https://"+(o?o+".":"")+"dc."+(r||"services.visualstudio.com")}return e}(),c=s[D]||d[D]||"",u=s[C],p=u?u+"/v2/track":d.endpointUrl,(l=[]).push((n="SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)",a=t,i=p,(o=(r=v(c,"Exception")).data).baseType="ExceptionData",o.baseData.exceptions=[{typeName:"SDKLoadFailed",message:n.replace(/\./g,"-"),hasFullStack:!1,stack:n+"\nSnippet failed to load ["+a+"] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: "+(S&&S.pathname||"_unknown_")+"\nEndpoint: "+i,parsedStack:[]}],r)),l.push(function(e,t,n,a){var i=v(c,"Message"),r=i.data;r.baseType="MessageData";var o=r.baseData;return o.message='AI (Internal): 99 message:"'+("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) ("+n+")").replace(/\"/g,"")+'"',o.properties={endpoint:a},i}(0,0,t,p)),function(e,t){if(JSON){var n=T.fetch;if(n&&!y.useXhr)n(t,{method:N,body:JSON.stringify(e),mode:"cors"});else if(XMLHttpRequest){var a=new XMLHttpRequest;a.open(N,t),a.setRequestHeader("Content-type","application/json"),a.send(JSON.stringify(e))}}}(l,p))}function i(e,t){f||setTimeout(function(){!t&&m.core||a()},500)}var e=function(){var n=l.createElement(k);n.src=h;var e=y[w];return!e&&""!==e||"undefined"==n[w]||(n[w]=e),n.onload=i,n.onerror=a,n.onreadystatechange=function(e,t){"loaded"!==n.readyState&&"complete"!==n.readyState||i(0,t)},n}();y.ld<0?l.getElementsByTagName("head")[0].appendChild(e):setTimeout(function(){l.getElementsByTagName(k)[0].parentNode.appendChild(e)},y.ld||0)}try{m.cookie=l.cookie}catch(p){}function t(e){for(;e.length;)!function(t){m[t]=function(){var e=arguments;g||m.queue.push(function(){m[t].apply(m,e)})}}(e.pop())}var n="track",r="TrackPage",o="TrackEvent";t([n+"Event",n+"PageView",n+"Exception",n+"Trace",n+"DependencyData",n+"Metric",n+"PageViewPerformance","start"+r,"stop"+r,"start"+o,"stop"+o,"addTelemetryInitializer","setAuthenticatedUserContext","clearAuthenticatedUserContext","flush"]),m.SeverityLevel={Verbose:0,Information:1,Warning:2,Error:3,Critical:4};var s=(d.extensionConfig||{}).ApplicationInsightsAnalytics||{};if(!0!==d[I]&&!0!==s[I]){var c="onerror";t(["_"+c]);var u=T[c];T[c]=function(e,t,n,a,i){var r=u&&u(e,t,n,a,i);return!0!==r&&m["_"+c]({message:e,url:t,lineNumber:n,columnNumber:a,error:i}),r},d.autoExceptionInstrumented=!0}return m}(y.cfg);function a(){y.onInit&&y.onInit(n)}(T[t]=n).queue&&0===n.queue.length?(n.queue.push(a),n.trackPageView({})):a()}(window,document,{
+src: "https://js.monitor.azure.com/scripts/b/ai.2.min.js", // The SDK URL Source
+crossOrigin: "anonymous", 
+cfg: { // Application Insights Configuration
+    connectionString: 'InstrumentationKey=9d406833-d6d8-47e7-bbca-6375b2741683;IngestionEndpoint=https://westus-0.in.applicationinsights.azure.com/;LiveEndpoint=https://westus.livediagnostics.monitor.azure.com/'
+}});</script>
+    
+    <link href="/manifest.json" rel="manifest" />
+
+    <script>
+        window.appName = 'Sage Knowledge';
+        window.appVersion = '26.07.00';
+        window.EnableFrontendObservability = 'false';
+        window.ObservabilityCollectorUrl = 'https://faro-collector-prod-us-west-0.grafana.net/collect/d1b7a1622fb3a3ace5d66fcb50e4f206';
+        window.ObservabilityEnvironment = 'production';
+
+        const expiration = {
+            'playedExpireTimeMins': 20160,
+            'unplayedExpireTimeMins': 1440
+                                                                                                                                                    };
+
+        localStorage.setItem('SCP_OFFLINE_VIDEO_STORE_EXPIRATION', JSON.stringify(expiration));
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous">
+        </script>
+
+    <script type="module" src="https://stscpextprdwestus001.blob.core.windows.net/assets/sk/js/site.BBrsY8Zs.js"></script>
+    
+    <script type="text/plain" class="optanon-category-C0002">LUX=function(){function n(){return Date.now?Date.now():+new Date}var r,t=n(),a=window.performance||{},e=a.timing||{activationStart:0,navigationStart:(null===(r=window.LUX)||void 0===r?void 0:r.ns)||t};function i(){return a.now?(r=a.now(),Math.floor(r)):n()-e.navigationStart;var r}(LUX=window.LUX||{}).ac=[],LUX.addData=function(n,r){return LUX.cmd(["addData",n,r])},LUX.cmd=function(n){return LUX.ac.push(n)},LUX.getDebug=function(){return[[t,0,[]]]},LUX.init=function(){return LUX.cmd(["init"])},LUX.mark=function(){for(var n=[],r=0;r<arguments.length;r++)n[r]=arguments[r];if(a.mark)return a.mark.apply(a,n);var t=n[0],e=n[1]||{};void 0===e.startTime&&(e.startTime=i());LUX.cmd(["mark",t,e])},LUX.markLoadTime=function(){return LUX.cmd(["markLoadTime",i()])},LUX.measure=function(){for(var n=[],r=0;r<arguments.length;r++)n[r]=arguments[r];if(a.measure)return a.measure.apply(a,n);var t,e=n[0],o=n[1],u=n[2];t="object"==typeof o?n[1]:{start:o,end:u};t.duration||t.end||(t.end=i());LUX.cmd(["measure",e,t])},LUX.send=function(){return LUX.cmd(["send"])},LUX.ns=t;var o=LUX;return window.LUX_ae=[],window.addEventListener("error",(function(n){window.LUX_ae.push(n)})),o}();
+    </script>
+    <script type="text/plain" class="optanon-category-C0002" src="https://cdn.speedcurve.com/js/lux.js?id=4642242769" defer crossorigin="anonymous"></script>
+
+
+        <script>
+            (function (w, d, t) {
+                _ml = w._ml || {};
+                _ml.eid = '90950';
+                var s, cd, tag; s = d.getElementsByTagName(t)[0]; cd = new Date();
+                tag = d.createElement(t); tag.async = 1;
+                tag.src = 'https://ml314.com/tag.aspx?' + cd.getDate() + cd.getMonth();
+                s.parentNode.insertBefore(tag, s);
+            })(window, document, 'script');
+        </script>
+
+    
+
+
+    <link rel="preconnect" href="https://stwidgetscmnprdwestus001.blob.core.windows.net/widgets" />
+    <link rel="preconnect" href="https://stpltrsrcscmnprdwus001.blob.core.windows.net/rsrcs" />
+
+    <link fetchpriority="high" rel="stylesheet" href="https://stscpextprdwestus001.blob.core.windows.net/assets/sk/siteCss.BSP5ei9v.css" />
+
+
+    
+    
+    
+
+
+
+</head>
+
+<body data-signed="false" class="home secondary-header home--universal-header">
+
+    
+
+    <!-- Google Tag Manager -->
+    <noscript>
+        <iframe fetchpriority="high" src="https://analytics.sagepub.com/ns.html?id=GTM-N4D6SB" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager -->
+
+
+<script type="text/javascript">
+    (function () {
+        var width = window.screen.width;
+        var body = document.querySelectorAll('body')[0];
+        if (width > 1023) {
+            body.classList.add('is-desktop');
+        } else if (width > 767) {
+            body.classList.add('is-tablet');
+        } else {
+            body.classList.add('is-mobile');
+        }
+    })();
+</script>
+
+<noscript><div>Javascript must be enabled for the correct page display</div></noscript>
+
+
+
+
+<!--
+Application: Sage Knowledge
+Version: 26.07.00
+Deployed On: 2026-05-20 10:18:16Z
+-->
+
+
+
+
+
+<sage-skip-link target="#main-content" validselectors="[tabindex]:not([tabindex=&#x27;-1&#x27;]), a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled])">Skip to main content</sage-skip-link>
+<input type="hidden" id="platformDomain" value="sk.sagepub.com" />
+<input type="hidden" id="refererDomains" value="cases.globalnetwork.io" />
+<input type="hidden" id="taxonomyName" value="Discipline" />
+<input type="hidden" id="frontEndConfigurationJson" value="{&quot;chatbotConfiguration&quot;:{&quot;audience&quot;:&quot;&quot;,&quot;backendEndpoint&quot;:&quot;&quot;,&quot;tokenEndpoint&quot;:&quot;&quot;},&quot;defaultPubDates&quot;:{&quot;defaultOriginalPubYearStart&quot;:1920,&quot;defaultOriginalPubYearEnd&quot;:2026,&quot;defaultOnlinePubYearStart&quot;:1920,&quot;defaultOnlinePubYearEnd&quot;:2026}}" />
+
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink" style="display:none;">
+    <title>icon/video/no-internet</title>
+    <g id="icon/video/no-internet" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group" transform="translate(2.500000, 7.000000)" fill="#000000" fill-rule="nonzero">
+            <path
+                d="M13.5,13.5 C12.1192881,13.5 11,14.6192881 11,16 C11,17.3807119 12.1192881,18.5 13.5,18.5 C14.8807119,18.5 16,17.3807119 16,16 C16,14.6192881 14.8807119,13.5 13.5,13.5 Z M13.5,14.5 C14.3284271,14.5 15,15.1715729 15,16 C15,16.8284271 14.3284271,17.5 13.5,17.5 C12.6715729,17.5 12,16.8284271 12,16 C12,15.1715729 12.6715729,14.5 13.5,14.5 Z"
+                id="Oval"></path>
+            <path
+                d="M13.5387566,-0.5 C19.2021857,-0.5 24.379629,2.20590081 27.4116171,6.60263882 C27.5683837,6.82996867 27.5111808,7.14134032 27.2838509,7.29810687 C27.0565211,7.45487341 26.7451494,7.39767055 26.5883829,7.17034069 C23.7434672,3.04487974 18.8741201,0.5 13.5387566,0.5 C8.15409174,0.5 3.24582345,3.09243758 0.414196126,7.28007422 C0.259515405,7.50882842 -0.051320017,7.56887685 -0.280074221,7.41419613 C-0.508828425,7.25951541 -0.568876847,6.94867998 -0.414196126,6.71992578 C2.60387641,2.25655908 7.82287632,-0.5 13.5387566,-0.5 Z">
+            </path>
+            <path
+                d="M13.5492885,4.5 C17.5031103,4.5 21.1971885,6.3505449 23.8834277,9.56010025 C24.0606614,9.77186151 24.0326712,10.0872042 23.82091,10.2644379 C23.6091487,10.4416716 23.293806,10.4136815 23.1165723,10.2019202 C20.6142888,7.21215759 17.1964608,5.5 13.5492885,5.5 C9.85427662,5.5 6.39538481,7.25770305 3.88662802,10.317047 C3.71152782,10.5305757 3.3964818,10.5617282 3.18295304,10.386628 C2.96942428,10.2115278 2.93827178,9.8964818 3.11337198,9.68295304 C5.80592857,6.39947149 9.54379909,4.5 13.5492885,4.5 Z">
+            </path>
+            <path
+                d="M13.5016706,9.5 C15.9777295,9.5 18.3384101,10.6078247 20.355303,12.6448293 C20.5495941,12.8410577 20.5480235,13.1576363 20.3517951,13.3519274 C20.1555666,13.5462184 19.838988,13.5446479 19.644697,13.3484194 C17.8058645,11.4912508 15.693593,10.5 13.5016706,10.5 C11.3084569,10.5 9.19499007,11.4924256 7.3554296,13.3516672 C7.16120918,13.5479655 6.84463117,13.54965 6.64833283,13.3554296 C6.45203448,13.1612092 6.45034998,12.8446312 6.6445704,12.6483328 C8.66220188,10.6091151 11.0241704,9.5 13.5016706,9.5 Z">
+            </path>
+        </g>
+        <rect id="Rectangle" fill="#000000"
+            transform="translate(17.695689, 15.378680) rotate(-45.000000) translate(-17.695689, -15.378680) "
+            x="1.69568901" y="14.8786797" width="32" height="1" rx="0.5"></rect>
+    </g>
+</svg>
+
+
+
+<div class="offline-modal" id="offline-detected" style="display: none;">
+    <div class="offline-modal-content">
+        <div class="offline-container">
+            <div style="float: left;padding-top:15px;padding-right:20px;">
+                <svg viewBox='0 0 30 30' width='50' height='50'>
+                    <use xlink:href='#icon/video/no-internet' />
+                </svg>
+            </div>
+            <div style="float: left;padding-top:30px;">
+                <h4>No internet connection.</h4>
+            </div>
+            <div style="float:right;padding-top:30px;">
+                <a href="/offline/" target="_blank" class="btn btn-secondary btn-xs">Go to my saved videos</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="scp-modal" id="cleared-filters-modal" style="display: none;">
+    <div class="scp-modal-content">
+        <h4>All search filters on the page have been cleared.</h4>
+    </div>
+</div>
+<div class="scp-modal" id="saved-search-modal" style="display: none;">
+    <div class="scp-modal-content">
+        <h4>Your search has been saved.</h4>
+    </div>
+</div>
+
+<div id="wrapper" class="js-wrapper">
+
+    <header id="header" role="banner" class="header__container--universal-header">
+        <div id="header-app">
+            <div id="universal-header" class="universal-header">
+                <universal-header
+                    origin-site=""></universal-header>
+            </div>
+
+
+        
+
+
+
+
+<div id="secondary-header" class="universal-secondary header-secondary">
+    <input type="hidden" id="searchMinYear" value="" />
+
+        <input type="hidden" id="secondaryHeaderContentTypes" value="[&quot;Handbooks&quot;,&quot;Encyclopedias&quot;,&quot;Dictionaries&quot;,&quot;Debates&quot;,&quot;Major Works&quot;]" />
+        <input type="hidden" id="secondaryHeaderContentTypeIds" value="[3,4,2,5,6]" />
+        <input type="hidden" id="secondaryHeaderProductIds" value="[2]" />
+
+    <div id="search-header" class="search-header__placeholder"></div>
+
+    <sage-secondary-header title="Reference" title-url="/reference" data-testid="nav-product-logo">
+            <template #icon>
+                <img class="portal-icon__icon logolink" fetchpriority="high" src="/images/sk/product-icons/reference.svg" alt="">
+            </template>
+            <template #navigation>
+                <sage-nav-bar-group>
+                        
+<sage-nav-bar-group-item>
+            
+<sage-nav-bar-link url="/reference/about" appearance="header" data-id="secondary-header-reference-about">
+    About
+</sage-nav-bar-link>
+</sage-nav-bar-group-item>
+                        
+<sage-nav-bar-group-item>
+            
+<sage-nav-bar-dropdown-button aria-label="Browse by Discipline" data-id="secondary-header-reference-browse-reference" short-title="Browse">
+    <template #title>Browse Reference</template>
+    <template #content>
+        <sage-nav-bar-dropdown-form title="Browse Reference">
+            <sage-form-grid>
+                <sage-form-field :inline="true">
+                    <template #label>
+                        <sage-label for="discipline-select">Select discipline:</sage-label>
+                    </template>
+                    <template #field>
+                        <sage-select aria-required="true" v-model="disciplineValue" :disabled="disciplinesDoNotExist" @change="populateSubjects" id="discipline-select">
+                            <option value="" selected>Please select</option>
+                            <option v-for="discipline in disciplines" :key="discipline.value" :value="discipline.value">
+                                {{ discipline.displayName }}
+                            </option>
+                        </sage-select>
+                    </template>
+                </sage-form-field>
+                <sage-form-field :inline="true">
+                    <template #label>
+                        <sage-label for="subject-select">Select subject:</sage-label>
+                    </template>
+                    <template #field>
+                        <sage-select v-model="subjectValue" :disabled="subjects.length === 0" @change="populateTopics" id="subject-select">
+                            <option value="" selected>Please select</option>
+                            <option v-for="subject in subjects" :key="subject.value" :value="subject.value">
+                                {{ subject.displayName }}
+                            </option>
+                        </sage-select>
+                    </template>
+                </sage-form-field>
+                <sage-form-field :inline="true">
+                    <template #label>
+                        <sage-label for="topic-select">Select topic:</sage-label>
+                    </template>
+                    <template #field>
+                        <sage-select v-model="topicValue" :disabled="topics.length === 0" id="topic-select">
+                            <option value="" selected>Please select</option>
+                            <option v-for="topic in topics" :key="topic.value" :value="topic.value">
+                                {{ topic.displayName }}
+                            </option>
+                        </sage-select>
+                    </template>
+                </sage-form-field>
+                <sage-button :disabled="isSearchButtonDisabled === true" @sage-button-click="submitDisciplineSearch">Go</sage-button>
+            </sage-form-grid>
+        </sage-nav-bar-dropdown-form>
+    </template>
+</sage-nav-bar-dropdown-button>
+</sage-nav-bar-group-item>
+                        
+<sage-nav-bar-group-item>
+            
+
+<sage-nav-bar-dropdown-button aria-label="Information For" data-id="secondary-header-reference-information-for" short-title="Information">
+    <template #title><span>Information For</span></template>
+    <template #content>
+        <sage-nav-bar-dropdown-menu>
+                    <sage-nav-bar-dropdown-menu-item title="Information for instructors"
+                                                     url="/reference/instructor-info"
+                                                     data-id="secondary-headersecondary-header-reference-information-for-instructors"
+                    
+ >
+                    </sage-nav-bar-dropdown-menu-item>
+                    <sage-nav-bar-dropdown-menu-item title="Information for librarians"
+                                                     url="/reference/librarian-info"
+                                                     data-id="secondary-headersecondary-header-reference-information-for-librarians"
+                    
+ >
+                    </sage-nav-bar-dropdown-menu-item>
+                    <sage-nav-bar-dropdown-menu-item title="Information for students and researchers"
+                                                     url="/reference/student-info"
+                                                     data-id="secondary-headersecondary-header-reference-information-for-students-and-researchers"
+                    
+ >
+                    </sage-nav-bar-dropdown-menu-item>
+                    <sage-nav-bar-dropdown-menu-item title="FAQ"
+                                                     url="/faq"
+                                                     data-id="secondary-headersecondary-header-reference-faq"
+                    
+ >
+                    </sage-nav-bar-dropdown-menu-item>
+        </sage-nav-bar-dropdown-menu>
+    </template>
+</sage-nav-bar-dropdown-button>
+</sage-nav-bar-group-item>
+                </sage-nav-bar-group>
+                    
+
+<sage-button size="small"
+             color="primary"
+             url="http://freetrials.sagepub.com/skcorpsite"
+             data-id="secondary-header-reference-free-trial"
+             
+ >
+    
+    Free Trial
+</sage-button>
+            </template>
+        <template #login>
+            
+
+<div class="signin-area__container info-header">
+    <div class="signin-area drop-holder d-desktop-none js-slide-holder" data-slide-holder="signin-active">
+        <div class="meta-drop">
+            <sage-icon-button class="flyout__icon link-back d-none btn-k-dialog-back"
+                              data-id="secondary-header-mobile-arrowback"
+                              icon="arrow-back"
+                              screen-reader-text="link back">
+            </sage-icon-button>
+            <strong class="title">Sign in:</strong>
+            <sage-icon-button class="flyout__icon close"
+                              data-id="secondary-header-mobile-iconclose"
+                              icon="close"
+                              screen-reader-text="close">
+            </sage-icon-button>
+        </div>
+        <div class="scroll-block">
+            <div class="scroll-holder">
+                <ul>
+                        <li>
+                            <a role="button"
+                               href="#"
+                               class="js-k-dialog-link"
+                               data-k-dialog-link="dialog-signin-profile"
+                               data-id="secondary-header-mobile-profile"
+                               data-testid="nav-account-menu">
+                                Sign in to my profile <span class="icon-angle-right"></span>
+                            </a>
+                            <a role="button"
+                               href="#"
+                               class="js-k-dialog-link"
+                               data-k-dialog-link="dialog-signed-profile"
+                               style="display:none"
+                               data-id="secondary-header-mobile-profile-signedin"
+                               data-testid="nav-account-menu">
+                                My Profile <span class="icon-angle-right"></span>
+                            </a>
+                        </li>
+                    <li>
+                        <a role="button"
+                           href="/login/oidcsignin"
+                           class="js-k-dialog-link"
+                           data-id="secondary-header-mobile-institution">
+                            Get access off-campus <span class="icon-angle-right"></span>
+                        </a>
+                        <a role="button"
+                           href="#"
+                           class="js-k-dialog-link"
+                           data-k-dialog-link="dialog-signed-insitute"
+                           style="display:none"
+                           data-id="secondary-header-mobile-institution-signedin">
+                            
+                            <img src="https://securecenter.sagepub.com/Logo/1/"
+                                 alt="Not Logged In"
+                                 aria-hidden="aria-hidden"
+                                 width="104"
+                                 height="25"
+                                 style="display:none" />
+                            <span class="icon-angle-right"></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="sign-in-area__mobile-icon-container">
+        <sage-icon-button class="sign-in-area__mobile-icon signin-block-opener js-slide-menu"
+                          data-id="secondary-header-mobile-signin"
+                          data-slide-id="signin-active"
+                          icon="login-outlined">
+            Sign in
+        </sage-icon-button>
+    </div>
+    <div class="signin-area__desktop-buttons signin-meta d-none d-desktop-flex" role="group" aria-label="Sign in:">
+        <span class="signin-area__desktop-buttons-title">Sign in:</span>
+        <div class="signin-area__desktop-buttons-group d-flex">
+                <div class="signin-area__desktop-button-holder">
+                    <sage-button class="js-k-dialog-link"
+                                 data-k-dialog-link="dialog-signin-profile"
+                                 data-id="secondary-header-profile"
+                                 data-testid="nav-account-menu"
+                                 size="small"
+                                 outline-with-theme-on-hover
+                                 color="primary">
+                        My profile
+                    </sage-button>
+                    <sage-button class="signin-area__profile-button--signed-in js-k-dialog-link"
+                                 data-k-dialog-link="dialog-signed-profile"
+                                 style="display:none"
+                                 data-id="secondary-header-profile-signedin"
+                                 data-testid="nav-account-menu"
+                                 size="small"
+                                 outline-with-theme-on-hover
+                                 truncate-long-text
+                                 title="My Profile"
+                                 text-case="none"
+                                 color="primary">
+                        My Profile
+                    </sage-button>
+                </div>
+            <div class="signin-area__desktop-button-holder">
+                <sage-button url="/login/oidcsignin"
+                             data-k-dialog-link="dialog-signin-institute"
+                             data-id="secondary-header-institution"
+                             size="small"
+                             outline-with-theme-on-hover
+                             color="primary">
+                    Institution
+                </sage-button>
+
+            </div>
+        </div>
+    </div>
+</div>
+        </template>
+    </sage-secondary-header>
+</div>
+
+
+            
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" aria-label="Main content">
+        
+
+
+
+<input type="hidden" class="js-base-url" value="hnbk/edvol" />
+<input type="hidden" class="js-parent-url" value="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development" />
+<input type="hidden" class="js-is-chapter-entry" value="true" />
+
+<input type="hidden" id="contentId" value="214366" />
+<input type="hidden" id="XmlId" value="22-employee-onboarding" />
+<input type="hidden" id="eIsbn" value="9781529674088" />
+
+<script type="text/javascript">
+    const lux = window.LUX || {};
+    lux.label = "Content";
+</script>
+
+
+
+<input type="hidden" id="video-contenttype" value="handbook" />
+<input type="hidden" id="video-id" value="214366" />
+<input type="hidden" id="video-uri" value="the-sage-handbook-of-human-resource-development" />
+<input type="hidden" id="video-baseuri" value="hnbk/edvol" />
+<input type="hidden" id="video-url" value="the-sage-handbook-of-human-resource-development" />
+<input type="hidden" id="video-authorized" value="true" />
+<input type="hidden" id="video-profileloggedin" value="true" />
+<input type="hidden" id="video-eisbn" value="9781529674088" />
+<input type="hidden" id="video-productcode" value="T284997SK" />
+<input type="hidden" id="video-bc-account-id" value="268012963001" />
+<input type="hidden" id="video-bc-polcy-key" value="BCpkADawqM1H7gGMU6MFr2ijF-8B5-KiLn3Imi45z2u3XipK6YgHeymcItvWaRlobmYHb_Q8b4uRxhTQw-RY0EkmLqenpUxZjHZpg2iLp5r-bK6SRZ3WX0WtWv0" />
+
+
+
+<div class="tab-content-sticky" data-sticky-tab-bar></div>
+
+    <nav class="breadcrumb-holder d-none d-tablet-block js-breadcrumb-holder" role="navigation" aria-label="breadcrumb" data-breadcrumbs>
+        <div class="container">
+            <ul>
+                        <li class="Home"><a href="/">Home</a></li>
+                        <li class="PrimaryPortal"><a href="/reference">Reference</a></li>
+                        <li class="Content"><a href="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/toc">The Sage Handbook of Human Resource Development</a></li>
+                        <li class="Entry"><a href=""> Employee Onboarding</a></li>
+            </ul>
+                    <input type="hidden" id="breadcrumbContentUrl" name="breadcrumbContentUrl" value="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/toc"/>
+                    <input type="hidden" id="breadcrumbEntryName" name="breadcrumbEntryName" value=" Employee Onboarding"/>
+        </div>
+    </nav>
+
+
+<section id="main" tabindex="-1" aria-label="handbook content" class="js-content-page-app handbook-content-page hnbk/edvol-product-page" data-app-arg="{&quot;eIsbn&quot;:9781529674088,&quot;userModel&quot;:{&quot;isLoggedIn&quot;:false,&quot;isProfileLoggedIn&quot;:false,&quot;isContentTokenLoggedIn&quot;:false,&quot;hideSageRecommends&quot;:false,&quot;hideUnavailableContent&quot;:false,&quot;fullAccessOverride&quot;:false,&quot;userId&quot;:0,&quot;email&quot;:&quot;&quot;,&quot;hideBookShelf&quot;:false,&quot;disableProfiles&quot;:false,&quot;libraryContactEmail&quot;:null},&quot;addToList&quot;:true,&quot;textSize&quot;:false,&quot;partIdentifier&quot;:&quot;22-employee-onboarding&quot;,&quot;addedToList&quot;:false}">
+    <section class="books-block content-locked">
+
+        <div class="container">
+            <div class="two-columns">
+                <div id="content" role="region" aria-label="content tab panel">
+                    <div id="tabstrip" class="k-tabstrip js-tabstrip" data-tabs>
+                        <ul class="tabset-list k-tabstrip-items">
+                                <li id="tabstrip-1" class="k-item " role="tab" aria-controls="tabstrip-1" tabindex="-1"><h2 class="k-link">Summary</h2></li>
+                                <li id="tabstrip-2" class="k-item active k-state-active" role="tab" aria-controls="tabstrip-2" tabindex="0"><h2 class="k-link">Contents</h2></li>
+                                <li id="SubjectIndexTab" class="k-item " role="tab" aria-controls="tabstrip-3" tabindex="-1"><h2 class="k-link">Subject index</h2></li>
+                        </ul>   
+                            <div class="tab-content handbook-holder  js-content-holder"
+                                 data-post-url="">
+                                <div class="holder content-tab chapter-holder" id="tabstrip-1"
+                                
+ >
+                                        
+<p>The Sage Handbook of Human Resource Development offers a comprehensive exploration of the evolving landscape of HRD, serving as both an orientation to the profession and an analytical examination of HRD as a field of study and research. The handbook addresses key questions, such as the state of HRD globally, its changes over the past decade, and the foundational philosophies and values shaping research and practice in HRD. Across eight sections, the handbook covers foundational aspects, theoretical influences, learning and workforce development, talent and career development, leadership and organizational development, diversity, equity, inclusion, and belonging, technology-enhanced HRD, and emerging issues and future directions. Each section provides insights into diverse topics ranging from workplace learning, action learning, and employee engagement to social media, artificial intelligence, and future trends. With contributions from scholars across the globe, the handbook reflects the global nature of HRD, making it applicable to academic programs worldwide. Designed for academics, graduate students, HR leaders, executives, managers, and consultants, this handbook stands out with its diverse perspectives and insights, making it an indispensable guide for those seeking a deep understanding of the dynamic field of Human Resource Development. A. FOUNDATIONS OF THE DISCIPLINE OF HRD, B. THEORETICAL INFLUENCES ON HRD, C. LEARNING AND WORKFORCE DEVELOPMENT, D. TALENT AND CAREER DEVELOPMENT, E. LEADERSHIP AND ORGANIZATIONAL DEVELOPMENT, F. DIVERSITY, EQUITY, INCLUSION, AND BELONGING, G. TECHNOLOGY ENHANCED HUMAN RESOURCE DEVELOPMENT, and H. EMERGING ISSUES AND FUTURE DIRECTIONS</p>
+                                </div>
+                            </div>
+                            <div class="tab-content handbook-holder  js-content-holder"
+                                 data-post-url="">
+                                <div class="holder content-tab chapter-holder" id="tabstrip-2"
+                                
+ >
+                                        
+    <input type="hidden" class="hidden-download-link" value="https://sk.sagepub.com/hnbk/edvol/download/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding.pdf" />
+
+<div class="chapter-wrapper" data-iscontentstabcontainer data-testid="content-body">
+    <div class="chapter-holder chapter-locked" data-pdf-url="https://sk.sagepub.com/hnbk/edvol/download/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding.pdf" data-book-url="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/toc">
+        <div class="back-btn-holder">
+            <a href="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/toc" onclick="HideDownloadLink();" data-back-to-links-area data-testid="content-back-to-toc" class="btn-link-back btn btn-secondary"><span class="icon-angle-left"><span class="sr-only">icon back</span></span>Back to table of contents</a>
+        </div>
+        <div class="chapter-info">
+            <h1> Employee Onboarding</h1>
+            <ul class="meta-list">
+                        <li>   <strong class="title">Edited by:</strong><div class="tooltip-link-holder book-metadata-author" data-role="tooltip" data-bioid="536669" data-showbio="True"><a href="javascript:void(0);" class="bioIDLink has-tolltip">Tonette S. Rocco</a></div>, <div class="tooltip-link-holder book-metadata-author" data-role="tooltip" data-bioid="679796" data-showbio="True"><a href="javascript:void(0);" class="bioIDLink has-tolltip">Michael Lane Morris</a></div>, <div class="tooltip-link-holder book-metadata-author" data-role="tooltip" data-bioid="651691" data-showbio="True"><a href="javascript:void(0);" class="bioIDLink has-tolltip">Rob F. Poell</a></div><br/>   <strong class="title"></strong>Michael Kirchner &amp; Susan Yelich Biniecki</li>
+                <li><strong class="title">In:</strong><a href="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding">The Sage Handbook of Human Resource Development</a></li>
+                    <li><strong class="title">Chapter DOI:</strong>https://<wbr>doi.<wbr>org/10.4135/9781529674088.n22</li>
+                    <li class="sticky-hidden"><strong class="title">Subject:</strong><a href="/Search/Results?subjects=[250]&sortBy=title">Human Resource Management (general)</a>, <a href="/Search/Results?subjects=[257]&sortBy=title">Human Resource Development</a></li>
+                    <li class="sticky-hidden"><strong class="title">Keywords:</strong><a href="/Search/Results?keywords=[{&quot;field&quot;:&quot;fulltext&quot;,&quot;text&quot;:&quot;job design&quot;}]&sortBy=title">job design</a>; <a href="/Search/Results?keywords=[{&quot;field&quot;:&quot;fulltext&quot;,&quot;text&quot;:&quot;organizations&quot;}]&sortBy=title">organizations</a>; <a href="/Search/Results?keywords=[{&quot;field&quot;:&quot;fulltext&quot;,&quot;text&quot;:&quot;recruitment&quot;}]&sortBy=title">recruitment</a></li>
+                
+    <a class="btn btn-secondary __outline" href="https://s100.copyright.com/AppDispatchServlet?publisherName=sageuk&amp;publication=bookuk&amp;publicationDate=2024-11-22&amp;orderBeanReset=true&amp;bookTitle=The Sage Handbook of Human Resource Development&amp;title= Employee Onboarding&amp;isbn=9781529672541&amp;eisbn=9781529674088&amp;contentID=10.4135%2F9781529674088.n22%3A9781529674088&amp;author=Tonette S. Rocco, Michael Lane Morris, Rob F. Poell et al" target="_blank">
+        Request Permissions <span class="icon-link"><span class="sr-only">icon link</span></span>
+    </a>        
+
+            </ul>
+            <div class="link-page-number-block text-right">
+                <ul>
+                    <li>
+                        <a class="pn-switcher" href="#">
+                            <span class="show-state">
+                                <span class="icon-show">
+                                </span>
+                                Show page numbers
+                            </span>
+                            <span class="hide-state">
+                                <span class="icon-hide">
+                                </span>
+                                Hide page numbers
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="chapter-html" data-anchors>
+            <section class="page-section"><div id="i2566"><span class="page-wrapper" id="page264"><span style="display:none;" class="pb page-number">[Page 264]</span></span><span class="page-wrapper" id="page265"><span style="display:none;" class="pb page-number">[Page 265]</span></span><h3 rend="Chapter" n="22" class="head"> Employee Onboarding</h3><p>Widely used within organizations (Holton, 2001), onboarding is an important contributor into establishing a positive work culture, communicating organizational goals, and increasing employee retention. Although onboarding is the first human resource development (HRD) opportunity to train and develop employees, onboarding largely has been overlooked as an organizational and human resources priority. Unsurprisingly, organization leaders report onboarding new employees is a priority but often done poorly—likely contributing to turnover rates higher than tenured employees (Bersin, 2014; Chillakuri, 2020; Ellis, Nifadkar, Bauer, &amp;amp; Erdogan, 2017). This chapter provides readers an introduction to onboarding, a framework of foundational and advanced practices, and a discussion of the future of onboarding.</p><section class="page-subsection"><div id="i2575"><h3 class="head">Background</h3><p>Employee onboarding has been used synonymously with various terms including orientation and socialization which contributes to ambiguity of this HRD initiative (Klein &amp;amp; Polin, 2012). Similarities and distinctions between terms have been offered (Baurer &amp;amp; Erdogan, 2011; Chao, 2012; Van Maanen, 1979), with scholars arguing socialization can be experienced without utilization of onboarding strategies and vice versa (Klein &amp;amp; Polin, 2012). In fact, onboarding encompasses both orientation and socialization as part of creating a comprehensive experience intended to meet the needs of both employer and employee. Klein and Polin (2012) defined onboarding as a set of formal and informal practices, programs, policies implemented by organizations to <span class="page-wrapper" id="page266"><span style="display:none;" class="pb page-number">[Page 266]</span></span>support newcomer adjustment. Onboarding expedites socialization of newcomers into their roles and the organization (Van Maanen &amp;amp; Schein, 1979). Regardless of the term used, onboarding's primary intent is to successfully integrate new employees into their new job and the organization's culture; to reduce new hires’ anxiety and uncertainty; and to provide role clarity (Becker &amp;amp; Bish, 2019; Heneman, Judge, &amp;amp; Kammeyer-Mueller, 2019; Schroth, 2019).</p><p>Organization newcomers require support as part of their transition into new roles and workplace culture. They face a great deal of uncertainty and may experience difficulty breaking into existing employment networks (Wanberg, 2012). Newcomers also may enter the organization with preconceived notions about their new position and work environment. Historically, onboarding programs have been presented from the employer's perspective, as organizations try to “fit” employees into the organization's norms (Cable et al., 2013). However, attention toward improving newcomers’ transition into the job and work environment is still an important aspect of improving employee satisfaction and retention (Kirchner &amp;amp; Akdere, 2019).</p><p>Employee onboarding is an important HRD and organizational leadership responsibility yet is often overlooked in favor of other seemingly more important strategic initiatives (Caldwell &amp;amp; Caldwell, 2016). HRD has devoted extensive time toward employee development and learning, training, motivation, engagement, and coaching and mentoring; however, effective onboarding also plays a key role in integrating these efforts toward improving specific performance end goals (Anthony-McMann, Ellinger, Astakhova, &amp;amp; Halbesleben, 2017; Arnulf, Dysvik, &amp;amp; Larsen, 2019; Balakrishnan et al., 2013; Carter &amp;amp; Youssef-Morgan, 2019; House, 2020; Massenberg, Schulte, &amp;amp; Kauffeld, 2017; Nimon &amp;amp; Shuck, 2020; Poell, 2017). The relationship between the field of HRD and employee onboarding is significant. Research has revealed numerous positives for both employers and newcomers when a comprehensive onboarding program is used. Similarly, most organizations inherently believe onboarding is an essential aspect of assimilating and socializing newcomers (Holton, 2001). As such, onboarding should be treated as an investment in employees rather than an organizational expense (Stanley, 2012).</p><p>...</p></div></section></div></section>
+        </div>
+
+        
+
+
+<div class="pager-block" role="navigation" aria-label="skip chapters">
+    <ul class="page-links" data-pager>
+            <li class="prev" data-item-name="Chapter 21:  The Fourth and Fifth Industrial Revolutions: HRD&#x27;s Role in Preparing Graduates for Future Work">
+                    <a href="#" data-ajax-link data-ajax-url-content="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/21-fourth-fifth-industrial-revolutions-hrds-role">
+                        <strong class="title">Chapter 21</strong>
+                        <p> The Fourth and Fifth Industrial Revolutions: HRD's Role in Preparing Graduates for Future Work</p>
+                    </a>
+            </li>
+
+            <li class="next" data-item-name="Chapter 23:  Coaching and Mentoring">
+                    <a href="#" data-ajax-link data-ajax-url-content="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/23-coaching-mentoring">
+                        <strong class="title">Chapter 23</strong>
+                        <p> Coaching and Mentoring</p>
+                    </a>
+            </li>
+    </ul>
+</div>
+
+    </div>
+</div>
+                                </div>
+                            </div>
+                            <div class="tab-content handbook-holder  js-content-holder"
+                                 data-post-url="">
+                                <div class="holder content-tab chapter-holder" id="tabstrip-3"
+                                
+ >
+                                        
+<div class="subject-index paging-container no-lock">
+    <div class="section hide-on-mobile">
+        <div class="subject-index-search-bars-div sidebar">
+            <form class="search-form" action="#" aria-label="Search within this book" id="subject-starts-with-form" role="search">
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8JnYOxD3EvlOhUwv9VPJ7orXYHJof3-F_6DLgGG5dscStd1BhHXH2byWsAb5uVqNFTqMsYRiY_KnJB1tVTZFzHTHExEmcfss3mr5fwq--71CSPO0DNm-62lgrKELRAtYwujSN14HM5VeTgIfcrKidQ8" />
+                <div class="form-element">
+                    <input type="search" title="books-search-input1" id="subjects-starts-with-box" placeholder="Starts with..." data-cross-query="true">
+                    <button type="submit" title="search" id="starts-with-in-subjects"><span class="icon-search"></span><span class="hidden">hidden</span></button>
+                    <input type="hidden" id="selectedLetter" />
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <nav class="paging-a-z d-desktop-flex ajax-links" role="navigation" aria-label="A-Z">
+        <div class="title d-desktop-none">Entries A-Z</div>
+        <div class="open-close d-desktop-flex">
+            <a href="#" class="opener d-desktop-none" data-placeholder="Select Filter">
+                <span class="opener-text"></span>
+                <span class="icon-angle-up"></span>
+                <span class="icon-angle-down"></span>
+            </a>
+            <div class="slide-set">
+                <ul class="numbers-filter">
+                    <li class="" ><a href="#">[0-9]</a></li>
+                </ul>
+                <ul class="slide">
+                        <li class="" ><a href="#">A</a></li>
+                        <li class="" ><a href="#">B</a></li>
+                        <li class="" ><a href="#">C</a></li>
+                        <li class="" ><a href="#">D</a></li>
+                        <li class="" ><a href="#">E</a></li>
+                        <li class="" ><a href="#">F</a></li>
+                        <li class="" ><a href="#">G</a></li>
+                        <li class="" ><a href="#">H</a></li>
+                        <li class="" ><a href="#">I</a></li>
+                        <li class="" ><a href="#">J</a></li>
+                        <li class="" ><a href="#">K</a></li>
+                        <li class="" ><a href="#">L</a></li>
+                        <li class="" ><a href="#">M</a></li>
+                        <li class="" ><a href="#">N</a></li>
+                        <li class="" ><a href="#">O</a></li>
+                        <li class="" ><a href="#">P</a></li>
+                        <li class="" ><a href="#">Q</a></li>
+                        <li class="" ><a href="#">R</a></li>
+                        <li class="" ><a href="#">S</a></li>
+                        <li class="" ><a href="#">T</a></li>
+                        <li class="" ><a href="#">U</a></li>
+                        <li class="" ><a href="#">V</a></li>
+                        <li class="" ><a href="#">W</a></li>
+                        <li class="disabled" aria-disabled=&quot;true&quot;><a href="#">X</a></li>
+                        <li class="disabled" aria-disabled=&quot;true&quot;><a href="#">Y</a></li>
+                        <li class="disabled" aria-disabled=&quot;true&quot;><a href="#">Z</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <span id="subject-index-id" class="hidden">214366</span>
+    <div class="subject-index-search-form search-results-div"></div>
+    <div class="subject-index-search-form alpha-results">
+        <ul class="list ajax-target">
+            <li>Loading...</li>
+        </ul>
+    </div>
+</div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+                <aside id="sidebar" class="sidebar sidebar--mobile-disable" data-testid="content-right-rail">
+                    <ul class="site-info-lists">
+                        <li class="active">
+                                <form class="search-form search-within js-search-within" action="#" aria-label="search within book" data-contenttype="chapter" id="chapter-search-within-form" role="search" data-id="search-within-form" data-highlight="False">
+        <input name="__RequestVerificationToken" type="hidden" value="CfDJ8JnYOxD3EvlOhUwv9VPJ7orXYHJof3-F_6DLgGG5dscStd1BhHXH2byWsAb5uVqNFTqMsYRiY_KnJB1tVTZFzHTHExEmcfss3mr5fwq--71CSPO0DNm-62lgrKELRAtYwujSN14HM5VeTgIfcrKidQ8" />
+        <input type="hidden" id="hdnSearchIndex" />
+        <div class="form-element">
+            <input type="search" class="js-search-within-input" title="search within this chapter" placeholder="Search within this chapter" data-id="search-within-text-entry">
+            <div class="search-within-controls">
+                <div class="search-within-nav js-search-within-nav">
+                    <button class="btn-search-within js-search-within-prev" type="button" title="previous result" aria-label="previous result" data-id="search-within-previous-item"><span class="icon-angle-up"></span></button>
+                    <button class="btn-search-within js-search-within-next" type="button" title="next result" aria-label="next result" data-id="search-within-next-item"><span class="icon-angle-down"></span></button>
+                </div>
+                <button type="submit" title="search" data-id="search-within-submit"><span class="icon-search"></span><span class="d-none">Search</span></button>
+            </div>
+        </div>
+    </form>
+                                    <sage-content-tools @sage-content-tools-icon-click="handleIconClick" :added-to-list="addedToList" color="primary" :no-mobile-display="true">
+                <template #favourite>
+                    <sage-modal-add-to-list 
+                        :profile="vueUserModel"
+                        :lists="lists"
+                        :lists-containing-item="lists"
+                        :is-added-to-list="false"
+                        :error-message="errorMessage"
+                        :success-message="successMessage"
+                        @add-to-selected-list="handleAddToSelectedList"
+                        @sign-in="handleProfileLogin" 
+                        @create-new-list="handleAddToListCreateNewList" 
+                        @view-list="navigateToMyLists"           
+                        >
+                    </sage-modal-add-to-list>
+                </template>
+                <template #getlink>
+                    <sage-modal-get-link 
+                        link="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding"
+                        :video-link-types="[]"
+                    ></sage-modal-get-link>
+                </template>
+                <template #cite>
+                    <sage-modal-citation-tool
+                        :citations="{&quot;APA&quot;:&quot;Kirchner, M., &amp;amp; Biniecki, S. (2024).  employee onboarding. In T. S. Rocco, M. L. Morris, R. F. Poell (Eds.) &lt;em&gt;Employee onboarding&lt;/em&gt; (Vol. 0, pp. -). Sage Publications Ltd, https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22&quot;,&quot;Chicago&quot;:&quot;Kirchner, Michael, and Susan Yelich Biniecki. \&quot; Employee Onboarding.\&quot; In &lt;em&gt;The Sage Handbook of Human Resource Development&lt;/em&gt;,  edited by Rocco, Tonette S., Michael L. Morris, and Rob F. Poell, . 55 City Road: Sage Publications Ltd, 2024. https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22.&quot;,&quot;Harvard&quot;:&quot;Kirchner, M. and Biniecki, S. 2024.  Employee Onboarding. In: &lt;em&gt;The Sage Handbook of Human Resource Development&lt;/em&gt;. Tonette S. Rocco, Michael L. Morris and Rob F. Poell Editors, 55 City Road: Sage Publications Ltd. pp.  Available at: &amp;lt;https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22&amp;gt; [Accessed 7 Jun 2026].&quot;,&quot;MLA&quot;:&quot;Kirchner, Michael and Susan Yelich Biniecki.\&quot; Employee Onboarding.\&quot; &lt;em&gt;The Sage Handbook of Human Resource Development.&lt;/em&gt; Edited by Tonette S Rocco, Michael L Morris and Rob F Poell,  Vol. 0. 55 City Road: Sage Publications Ltd, 2024, pp. . &lt;em&gt;Sage Knowledge&lt;/em&gt;, doi: https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22.&quot;,&quot;AMA&quot;:&quot;Kirchner, Michael, and Susan Yelich Biniecki.  employee onboarding. In Rocco T S, Morris M L, Poell R F, eds. &lt;em&gt;The Sage Handbook of Human Resource Development&lt;/em&gt;. Vol. 0. 55 City Road: Sage Publications Ltd;   2024: -.  doi:10.4135/9781529674088.n22&quot;}"
+                        :reference-managers="referenceManagers"
+                        @sage-modal-citation-export="handleExport($event,214366)">
+                    </sage-modal-citation-tool>
+                </template>
+            <template #share>
+                <sage-modal-share 
+                    :user-model="vueUserModel"
+                    @sage-modal-share-send="handleShareSend($event,'')"
+                    @sage-modal-share-sign-in="handleProfileLogin"
+                >
+                    <template #sharetool>
+                                        <div class="sharethis-inline-share-buttons"></div>
+                    </template>
+                </sage-modal-share>
+            </template>
+                <template #embed>
+                    <sage-modal-embed
+                        content-id="214366"
+                        embed-learn-more-url="/Home/EmbedLearnMore"
+                        embed-text="Content"
+                        :embed-url="embedUrl"
+                        :video-link-types="[]"
+                        part-id="-22-employee-onboarding"
+                        :is-video="false"
+                    >
+                        <template v-slot:image>
+                            <a href="/images/shared/video/video-embed.png" target="_blank" rel="noopener"><span class="sr-only">(opens in new window)</span><img src="/images/shared/video/video-embed.png" alt="This is an image of a Sage Knowledge video on a Learning Management System" /></a>
+                        </template>
+                    </sage-modal-embed>
+                </template>
+            <template #extrabuttons>
+                        <sage-icon-button icon="download" v-if="downloadPDFLink !== null" :disabled="true" :url="downloadPDFLink" target="_blank" color="primary" data-testid="content-download-pdf">PDF</sage-icon-button>
+            </template>
+        </sage-content-tools>
+
+                        </li>
+                            <li class="book-sub-nav">
+                            </li>
+                    </ul>
+                        
+
+<sage-on-this-page v-if="showToc" :auto-scroll="true" :expanded="expanded" :structure="structure" title="On this page"
+    :next-link="navigation?.nextLink" :prev-link="navigation?.prevLink" sticky-top="115px" gap-bottom="8px">
+</sage-on-this-page>
+
+<input type="hidden" id="js-on-this-page-next-link" data-json="\u0022{\\u0022heading\\u0022:\\u0022Chapter 23\\u0022,\\u0022href\\u0022:\\u0022https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/23-coaching-mentoring\\u0022,\\u0022title\\u0022:\\u0022 Coaching and Mentoring\\u0022}\u0022" />
+<input type="hidden" id="js-on-this-page-prev-link" data-json="\u0022{\\u0022heading\\u0022:\\u0022Chapter 21\\u0022,\\u0022href\\u0022:\\u0022https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/21-fourth-fifth-industrial-revolutions-hrds-role\\u0022,\\u0022title\\u0022:\\u0022 The Fourth and Fifth Industrial Revolutions: HRD\\\\u0027s Role in Preparing Graduates for Future Work\\u0022}\u0022" />
+<input type="hidden" id="js-on-this-page-is-chapter-tab" data-json="True" />
+<input type="hidden" id="js-on-this-page-should-hide-prev-and-next-links"
+    data-json="False" />
+
+                    <div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+        
+<div class="locked-info-content" data-lock-screen>
+    <div class="container">
+        <div class="holder holder--double">
+            <div class="block">
+                <div class="text-holder locked">
+                    <span class="icon-lock"><span class="sr-only">locked icon</span></span>
+                    <h2 class="h3">Sign in to access this content</h2>
+                    <a role="button" href="#"
+                        class="btn btn-primary btn-md signin-block-opener js-k-dialog-link js-slide-menu"
+                        data-k-dialog-link="dialog-signin-institute" data-slide-id="signin-active">Sign in</a>
+                </div>
+            </div>
+                <div class="block">
+                    <div class="text-holder">
+                        <h2 class="h3">Get a 30 day FREE TRIAL</h2>
+                        <ul class="bullet-list">
+                            <li>
+                                <div class="ico-holder"><img src="/images/shared/icons/bullet.svg" alt=""
+                                        width="25" height="18">
+                                </div>
+                                <div class="text">Watch videos from a variety of sources bringing classroom topics to
+                                    life
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ico-holder"><img src="/images/shared/icons/bullet.svg" alt=""
+                                        width="25" height="18">
+                                </div>
+                                <div class="text">Read modern, diverse business cases</div>
+                            </li>
+                            <li>
+                                <div class="ico-holder"><img src="/images/shared/icons/bullet.svg" alt=""
+                                        width="25" height="18">
+                                </div>
+                                <div class="text">Explore hundreds of books and reference titles</div>
+                            </li>
+                        </ul>
+                        <a href="http://freetrials.sagepub.com/skcorpsite"
+                            class="btn btn-primary btn-md d-noneo d-desktop-inline-block signin-block-opener">sign up
+                            today!</a>
+                    </div>
+                </div>
+        </div>
+    </div>
+</div>
+    </section>
+
+    
+<input type="hidden" class="js-elements-json" value="[{&quot;closeOnly&quot;:null,&quot;displayName&quot;:&quot;On this page&quot;,&quot;name&quot;:&quot;on-this-page&quot;},{&quot;closeOnly&quot;:null,&quot;displayName&quot;:&quot;Tools&quot;,&quot;name&quot;:&quot;tools&quot;}]" />
+<sage-small-screen-alternate-nav ref="mobileNav" :elements="elements">
+        <template #on-this-page>
+            <sage-page-nav :auto-scroll="false" :expanded="expanded" :structure="structure" :hide-header="true"
+            :next-link="navigation?.nextLink" :prev-link="navigation?.prevLink" @sage-page-nav-click="handleNavClick">
+            </sage-page-nav>
+        </template>
+        <template #tools>
+                    <sage-content-tools @sage-content-tools-icon-click="handleIconClick" :added-to-list="addedToList" color="primary" :no-mobile-display="true">
+                <template #favourite>
+                    <sage-modal-add-to-list 
+                        :profile="vueUserModel"
+                        :lists="lists"
+                        :lists-containing-item="lists"
+                        :is-added-to-list="false"
+                        :error-message="errorMessage"
+                        :success-message="successMessage"
+                        @add-to-selected-list="handleAddToSelectedList"
+                        @sign-in="handleProfileLogin" 
+                        @create-new-list="handleAddToListCreateNewList" 
+                        @view-list="navigateToMyLists"           
+                        >
+                    </sage-modal-add-to-list>
+                </template>
+                <template #getlink>
+                    <sage-modal-get-link 
+                        link="https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-human-resource-development/chpt/22-employee-onboarding"
+                        :video-link-types="[]"
+                    ></sage-modal-get-link>
+                </template>
+                <template #cite>
+                    <sage-modal-citation-tool
+                        :citations="{&quot;APA&quot;:&quot;Kirchner, M., &amp;amp; Biniecki, S. (2024).  employee onboarding. In T. S. Rocco, M. L. Morris, R. F. Poell (Eds.) &lt;em&gt;Employee onboarding&lt;/em&gt; (Vol. 0, pp. -). Sage Publications Ltd, https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22&quot;,&quot;Chicago&quot;:&quot;Kirchner, Michael, and Susan Yelich Biniecki. \&quot; Employee Onboarding.\&quot; In &lt;em&gt;The Sage Handbook of Human Resource Development&lt;/em&gt;,  edited by Rocco, Tonette S., Michael L. Morris, and Rob F. Poell, . 55 City Road: Sage Publications Ltd, 2024. https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22.&quot;,&quot;Harvard&quot;:&quot;Kirchner, M. and Biniecki, S. 2024.  Employee Onboarding. In: &lt;em&gt;The Sage Handbook of Human Resource Development&lt;/em&gt;. Tonette S. Rocco, Michael L. Morris and Rob F. Poell Editors, 55 City Road: Sage Publications Ltd. pp.  Available at: &amp;lt;https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22&amp;gt; [Accessed 7 Jun 2026].&quot;,&quot;MLA&quot;:&quot;Kirchner, Michael and Susan Yelich Biniecki.\&quot; Employee Onboarding.\&quot; &lt;em&gt;The Sage Handbook of Human Resource Development.&lt;/em&gt; Edited by Tonette S Rocco, Michael L Morris and Rob F Poell,  Vol. 0. 55 City Road: Sage Publications Ltd, 2024, pp. . &lt;em&gt;Sage Knowledge&lt;/em&gt;, doi: https://&lt;wbr&gt;doi.&lt;wbr&gt;org/10.4135/9781529674088.n22.&quot;,&quot;AMA&quot;:&quot;Kirchner, Michael, and Susan Yelich Biniecki.  employee onboarding. In Rocco T S, Morris M L, Poell R F, eds. &lt;em&gt;The Sage Handbook of Human Resource Development&lt;/em&gt;. Vol. 0. 55 City Road: Sage Publications Ltd;   2024: -.  doi:10.4135/9781529674088.n22&quot;}"
+                        :reference-managers="referenceManagers"
+                        @sage-modal-citation-export="handleExport($event,214366)">
+                    </sage-modal-citation-tool>
+                </template>
+            <template #share>
+                <sage-modal-share 
+                    :user-model="vueUserModel"
+                    @sage-modal-share-send="handleShareSend($event,'')"
+                    @sage-modal-share-sign-in="handleProfileLogin"
+                >
+                    <template #sharetool>
+                                        <div class="sharethis-inline-share-buttons"></div>
+                    </template>
+                </sage-modal-share>
+            </template>
+                <template #embed>
+                    <sage-modal-embed
+                        content-id="214366"
+                        embed-learn-more-url="/Home/EmbedLearnMore"
+                        embed-text="Content"
+                        :embed-url="embedUrl"
+                        :video-link-types="[]"
+                        part-id="-22-employee-onboarding"
+                        :is-video="false"
+                    >
+                        <template v-slot:image>
+                            <a href="/images/shared/video/video-embed.png" target="_blank" rel="noopener"><span class="sr-only">(opens in new window)</span><img src="/images/shared/video/video-embed.png" alt="This is an image of a Sage Knowledge video on a Learning Management System" /></a>
+                        </template>
+                    </sage-modal-embed>
+                </template>
+            <template #extrabuttons>
+                        <sage-icon-button icon="download" v-if="downloadPDFLink !== null" :disabled="true" :url="downloadPDFLink" target="_blank" color="primary" data-testid="content-download-pdf">PDF</sage-icon-button>
+            </template>
+        </sage-content-tools>
+
+        </template>
+</sage-small-screen-alternate-nav>
+
+</section>
+
+<div role="complementary">
+    
+<div class="js-related-titles" data-contentid="214366" data-contenttypeid="2"
+    data-productid="2" data-unloaded>
+    <section class="further-books-block">
+        <div class="container">
+            <h2>Read next</h2>
+            <img class="loading-spinner" src="/images/shared/spinning-circles.svg" alt="Loading">
+        </div>
+    </section>
+    <section class="further-books-block">
+        <div class="container">
+            <h2>More like this</h2>
+            <img class="loading-spinner" src="/images/shared/spinning-circles.svg" alt="Loading">
+        </div>
+    </section>
+</div>
+        
+    <section class="further-books-block recommends-block">
+        <div class="container">
+            <h2>Sage Recommends</h2>
+            <p class="found">We found other relevant content for you on other Sage platforms.</p>
+        </div>
+
+        <div class="reel-gallery-wrap">
+            <div class="container">
+                <div class="books-slider reel-gallery reel-carousel recommend-carousel">
+                    <button class="prev" role="button" title="Previous slide"><span class="icon-arrow-left"><span
+                                class="sr-only">Previous</span></span></button>
+                    <div class="slider-mask">
+                        <div class="slider-wrap owl-carousel">
+
+                        </div>
+                    </div>
+                    <button class="next" role="button" title="Next slide"><span class="icon-arrow-right"><span
+                                class="sr-only">Next</span></span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="bookshelf-container" class="container" data-source="SK" data-doi="10.4135/9781529674088" data-unloaded>
+        <img class="loading-spinner" src="/images/shared/spinning-circles.svg" alt="Loading">
+    </div>
+
+</div>
+
+
+<div data-k-dialog="dialog-add-to-list" class="popup favorite js-dialog-add-to-list js-k-dialog"
+    data-k-dialog-class="modal-dialog" data-module-name="add-to-list-pop-up">
+
+    <input type="hidden" id="ProductCode" name="ProductCode" />
+    <input type="hidden" id="eIsbn" name="eIsbn" />
+    <input type="hidden" id="XmlId" name="XmlId" />
+    <input type="hidden" id="contentId" name="primaryId" />
+    <input type="hidden" id="Url" name="Url" />
+    <input type="hidden" id="Title" name="Title" />
+    <input type="hidden" id="PageType" name="PageType" />
+
+    <div class="dialog-holder">
+        <div class="title-holder">
+            <strong class="title js-title"></strong>
+            <a href="#" class="btn-close close-dialog" role="button" data-id="add-to-favorite-close">
+                <span class="icon-close">
+                    <span class="sr-only">close</span>
+                </span>
+            </a>
+        </div>
+        <div class="js-success-message">
+            <div class="message-banner js-message-banner" role="alert" aria-hidden="true">
+    <div class="message-banner__text js-message-banner-text"></div>
+    <a href="javascript:void(0)" class="message-banner__close js-message-banner-close" role="button">
+        <span class="icon-close"><span class="sr-only">Close</span></span>
+    </a>
+</div>
+        </div>
+        <div id="clip-info"></div>
+            <div class="dialog-content">
+                <p>
+                    Have you created a personal profile? Login or create a profile so that
+                    you can save clips, playlists and searches
+                </p>
+                <ul class="dialog-btn-list">
+                    <li><a href="#" role="button" class="btn btn-secondary js-k-dialog-link js-open-profile-login"
+                            data-k-dialog-link="dialog-signin-profile" data-item-name="save-to-my-list-login"
+                            data-id="add-to-favorite-login">Sign in/register</a></li>
+                </ul>
+            </div>
+    </div>
+</div>
+
+<script type="text/javascript">
+    const lockContent = 'content-locked';
+    function docReady(runFuction) {
+        if (document.readyState === "complete" || document.readyState === "interactive") {
+            setTimeout(runFuction, 1);
+        } else {
+            document.addEventListener("DOMContentLoaded", runFuction);
+        }
+    };
+
+    docReady(function () {
+        if (lockContent.length) {
+            $('.widget-accordion.expanded.active-opener > h2 > a').click();
+        }
+    });
+</script>
+
+
+
+<script type="text/x-kendo-template" id="resultTemplate">
+    <li><a href="#= url #">#= name # </a></li>
+</script>
+    </main>
+</div>
+
+
+
+<footer id="footer-app" role="contentinfo">
+    
+<sage-site-footer copyright-url="https://www.sagepub.com" class="footer" color="primary">
+        <sage-footer-section title="About">
+            <template #icon>
+                <img loading="lazy" src="/images/shared/footer-icons/about.svg" alt="" width="48" height="48">
+            </template>
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/about"
+        data-id="footer-aboutsagepublishing">About Sage Publishing</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="/accessibility"
+        data-id="footer-accessibility">Accessibility</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/about/sage-policies/corporate-policies"
+        data-id="footer-authorguidelinesaillm">Author Guidelines AI/LLM</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/us-privacy-statement"
+        data-id="footer-ccpa">CCPA</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/rights-and-permissions"
+        data-id="footer-permissions">Permissions</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/us-privacy-statement"
+        data-id="footer-personalinfo">CCPA &#x2013; Do Not Sell My Personal Information</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/privacy"
+        data-id="footer-privacypolicy">Privacy policy</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="http://sk.sagepub.com/terms-of-use"
+        data-id="footer-termsofuse">Terms of use</sage-footer-section-link>
+
+        </sage-footer-section>
+        <sage-footer-section title="Information for">
+            <template #icon>
+                <img loading="lazy" src="/images/shared/footer-icons/information.svg" alt="" width="48" height="48">
+            </template>
+                
+
+    <sage-footer-section-link url="/cases/author-info"
+        data-id="footer-authors">Authors</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="/faq"
+        data-id="footer-faq">Frequently Asked Questions</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="/information-for-instructors"
+        data-id="footer-instructors">Instructors</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="/information-for-librarians"
+        data-id="footer-librarians">Librarians</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="/information-for-students"
+        data-id="footer-studentsandresearchers">Students and researchers</sage-footer-section-link>
+
+                
+
+    <sage-footer-section-link url="/Login/ForceOidcSignIn"
+        data-id="footer-triallogin">Trial Login</sage-footer-section-link>
+
+        </sage-footer-section>
+        <sage-footer-section title="Stay in Touch">
+            <template #icon>
+                <img loading="lazy" src="/images/shared/footer-icons/mail.svg" alt="" width="48" height="48">
+            </template>
+                
+
+    <sage-footer-section-link url="https://www.sagepub.com/contact-and-support"
+        data-id="footer-contactus">Contact us</sage-footer-section-link>
+
+        </sage-footer-section>
+</sage-site-footer>
+
+    <div id="button-top">
+        <sage-button-top v-on:sage-button-top-click="handleBackToTop"
+        :use-theme-foreground-colour='true' />
+    </div>
+</footer>
+
+<div id="embedly-dialog">
+</div>
+
+
+
+<div class="popup-holder d-none">
+    <div class="signin-drop-block js-k-dialog" data-k-dialog="dialog-signin-profile" data-k-event="loginPopup">        
+        <a href="#" class="btn-k-dialog-close" role="button" data-id="mobile-profilelogin-iconclose"><span class="icon-close"><span class="sr-only">close</span></span></a>
+        <div class="signin-info">
+            <div class="signinfo-holder text-center">                
+                <div class="self-assessment-warning d-none js-dialog-hidden">
+                    <div class="ico-holder">
+                        <span class="icon-warning required"><span class="sr-only">icon warning</span></span>
+                    </div>
+                    <p class="info-text meta required js-self-assessment-warning" tabindex="-1">Navigating away from this page will delete your results</p>
+                    <p class="info-text meta">Please save your results to "My Self-Assessments" in your profile before navigating away from this page. </p>
+                </div>
+                <div class="meta-signin">
+                    <div class="ico-holder">
+                        <span class="icon-login" alt=""></span>
+                    </div>
+                    <p id="dialog-signin-profile">Sign in to my profile</p>
+                    <span class="info-text meta d-tablet-none d-desktop-block">Sign in here to access your reading lists, saved searches and alerts.</span>
+                </div>
+                
+                <div class="js-login-popup">
+                    
+<div class="wrap has-max-width">
+        <p>Please <a href="/Login/OidcSignIn">sign into your institution</a> before accessing your profile</p>
+</div>
+
+
+                </div>
+            </div>
+            <strong class="title">Want to try Sage Learning Resources first?</strong>
+            <p>Sign up for a free trial and experience all Sage Learning Resources have to offer.</p>
+            <a href="http://freetrials.sagepub.com/skcorpsite" target="_blank" class="btn btn-secondary btn-md" data-id="profilelogin-start30dayfreetrial">start free 30 day trial<span class="sr-only">opens in a new tab</span><span class="icon-link"></span></a>
+            <p>You must have a valid academic email address to sign up.</p>
+            <div class="text-center link-holder">
+                <a href="/login_help" data-id="profilelogin-contactsage">Need help? Contact Sage</a>
+            </div>            
+        </div>            
+    </div>
+    <div class="signin-drop-block js-k-dialog" data-k-dialog="dialog-signin-institute">
+        <a href="#" class="btn-k-dialog-close" role="button" data-id="mobile-institutionlogin-iconclose"><span class="icon-close"><span class="sr-only">close</span></span></a>
+        <div class="signin-info">
+            <div class="signinfo-holder text-center extra-margin">
+                <div class="meta-signin">
+                    <div class="ico-holder">
+                        <span class="icon-institution" alt=""></span>
+                    </div>
+                    <p id="dialog-signin-institute">Get off-campus access</p>
+                </div>
+            </div>
+
+            <div class="access-block no-padding">
+                <strong class="title extra-margin">With institutional access I can:</strong>
+                <ul class="no-bottom-indent">
+                    <li>View or download all content my institution has access to.</li>
+                </ul>
+                <div class="institution-login">
+                    <a href="/login/oidcsignin" class="btn btn-primary btn-md no-max-width" data-id="institutionlogin-getoffcampusaccess">access via your institution</a>
+                </div>
+            </div>
+
+            <strong class="title">Want to try Sage Learning Resources first?</strong>
+            <p>Sign up for a free trial and experience all Sage Learning Resources has to offer.</p>
+            <a href="http://freetrials.sagepub.com/skcorpsite" target="_blank" class="btn btn-secondary btn-md" data-id="institutionlogin-start30dayfreetrial">start free 30 day trial<span class="sr-only">opens in a new tab</span><span class="icon-link"></span></a>
+            <p>You must have a valid academic email address to sign up.</p>
+            <div class="text-center link-holder">
+                <a href="/login_help" data-id="institutionlogin-contactsage">Need help? Contact Sage</a>
+            </div>
+        </div>
+    </div>
+    <div class="signed-state-block js-k-dialog" data-k-dialog="dialog-signed-profile">
+        <a href="#" class="btn-k-dialog-close" role="button" data-id="mobile-profileloggedin-iconclose"><span class="icon-close"><span class="sr-only">close</span></span></a>
+        <span id="dialog-signed-profile" class="sr-only">Signed In to profile</span>
+        <strong class="title">You are signed in as: </strong>
+        <div class="ico-holder">
+            <span class="icon-login"><span class="sr-only">icon institution</span></span>
+            <span class="text"></span>
+        </div>
+        <ul class="btn-lists">
+            <li><a href="/Profile" class="btn btn-primary btn-md" data-id="profileloggedin-viewmyprofile">view my profile</a></li>
+            <li><a href="/Profile/MyLists" class="btn btn-primary btn-md" data-id="profileloggedin-viewmyprofile">view my lists</a></li>
+            <li>
+                <form action="/login/oidcprofilesignout" method="post">
+                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8JnYOxD3EvlOhUwv9VPJ7orXYHJof3-F_6DLgGG5dscStd1BhHXH2byWsAb5uVqNFTqMsYRiY_KnJB1tVTZFzHTHExEmcfss3mr5fwq--71CSPO0DNm-62lgrKELRAtYwujSN14HM5VeTgIfcrKidQ8" />
+                    <button type="submit" class="btn btn-primary btn-md btn-fw __outline js-sso" data-id="profileloggedin-signout" data-testid="nav-sign-out">sign out</button>
+                </form>
+            </li>
+        </ul>
+    </div>
+    <div class="signed-state-block js-k-dialog" data-k-dialog="dialog-signed-insitute">
+        <a href="#" class="btn-k-dialog-close" role="button" data-id="mobile-institutionloggedin-iconclose"><span class="icon-close"><span class="sr-only">close</span></span></a>
+        <div class="ico-holder insitute">
+            <span id="dialog-signed-insitute" class="sr-only">Logged in Institution</span>
+            <span class="text insitute" >Institution</span>
+            <div class="img-holder" style="display:none">
+            </div>
+            <span class="text"></span>
+        </div>
+        <ul class="btn-lists">
+            <li>
+                <form method="post" action="/login/oidcsignout">
+                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8JnYOxD3EvlOhUwv9VPJ7orXYHJof3-F_6DLgGG5dscStd1BhHXH2byWsAb5uVqNFTqMsYRiY_KnJB1tVTZFzHTHExEmcfss3mr5fwq--71CSPO0DNm-62lgrKELRAtYwujSN14HM5VeTgIfcrKidQ8" />
+                    <button type="submit" class="btn btn-primary btn-md btn-fw __outline js-sson" data-id="institutionloggedin-signout">sign out</button>
+                </form>
+            </li>
+        </ul>
+    </div>
+</div>
+<script id="templateContributorToolTip" type="text/x-kendo-template">
+    <div class="contributorMenu">
+        <div><a href="/Search/Results?bioid=#=target.data('bioid')#" class="find-content">Find content related to this author</a></div>
+        #if (target.data('showbio').toLowerCase() === 'true') {#
+            <div><a href="https://uk.sagepub.com/contributor/#=target.data('bioid')#" target="_blank" class="view-bio"><span class="sr-only">(opens in new window)</span>View bio</a></div>
+        #}#
+    </div>
+</script>
+
+
+
+    
+<script type="text/javascript">
+    function GACollectionMapper() {
+        switch ('Reference') {
+            case 'SRMCore':
+                return 'Core';
+            case 'SRMFoundations':
+                return 'Foundations';
+            case 'SRMDoingResearchOnline':
+                return 'DoingResearchOnline';
+            case 'SRMBusiness':
+                return 'SRMBusiness';
+            case 'SRMDataVisualizations':
+                return 'DataVisualization';
+            case 'SRMDiversifyingDecolonizingResearch':
+                return 'DiversifyingResearch';
+            case 'SRMDatasetsPart1':
+                return 'Datasets1';
+            case 'SRMCasesPart1':
+                return 'Cases1';
+            case 'SRMCasesPart2':
+                return 'Cases2';
+            case 'SRMMedicineCases':
+            case 'SRMMedicineVideo':
+                return 'Medicine';
+            case 'SRMDatasetsPart1':
+                return 'Datasets1';
+            case 'SRMDatasetsPart2':
+                return 'Datasets2';
+            default:
+                return '';
+        }
+    }
+
+    window.dataLayer = window.dataLayer || [];  //initialise DL unless already done
+    window.dataLayer.push(
+        {
+            'page': { 'name': 'Sage Reference - The Sage Handbook of Human Resource Development', 'type': 'content-product-overview', },
+            'product': {
+                'access': 'false',
+                'type': 'Handbooks',
+                'name': 'The Sage Handbook of Human Resource Development',
+                'e_isbn': 'e:9781529674088',
+                'collection': GACollectionMapper(),
+            }
+        });
+</script>
+
+
+
+
+
+
+<script async type="module" src="https://stscpextprdwestus001.blob.core.windows.net/assets/sk/js/site.BBrsY8Zs.js"></script>
+
+
+<script type="text/javascript">
+    if (window.sage) {
+        window.addEventListener("video_player:boot:complete", loadScripts);
+    }
+</script>
+
+
+    
+    <script type="application/ld&#x2B;json">
+        {"@context":"https://schema.org","@type":"Chapter","name":" Employee Onboarding","description":"The Sage Handbook of Human Resource Development offers a comprehensive exploration of the evolving landscape of HRD, serving as both an orientation to the profession and an analytical examination of HRD as a field of study and research. The handbook addresses key questions, such as the state of HRD globally, its changes over the past decade, and the foundational philosophies and values shaping research and practice in HRD. Across eight sections, the handbook covers foundational aspects, theoretical influences, learning and workforce development, talent and career development, leadership and organizational development, diversity, equity, inclusion, and belonging, technology-enhanced HRD, and emerging issues and future directions. Each section provides insights into diverse topics ranging from workplace learning, action learning, and employee engagement to social media, artificial intelligence, and future trends. With contributions from scholars across the globe, the handbook reflects the global nature of HRD, making it applicable to academic programs worldwide. Designed for academics, graduate students, HR leaders, executives, managers, and consultants, this handbook stands out with its diverse perspectives and insights, making it an indispensable guide for those seeking a deep understanding of the dynamic field of Human Resource Development. A. FOUNDATIONS OF THE DISCIPLINE OF HRD, B. THEORETICAL INFLUENCES ON HRD, C. LEARNING AND WORKFORCE DEVELOPMENT, D. TALENT AND CAREER DEVELOPMENT, E. LEADERSHIP AND ORGANIZATIONAL DEVELOPMENT, F. DIVERSITY, EQUITY, INCLUSION, AND BELONGING, G. TECHNOLOGY ENHANCED HUMAN RESOURCE DEVELOPMENT, and H. EMERGING ISSUES AND FUTURE DIRECTIONS","image":"https://stpltrsrcscmnprdwus001.blob.core.windows.net/rsrcs/sk/images/the-sage-handbook-of-human-resource-development/9781529672541-bookcover.jpg","datePublished":"2024-11-22","isAccessibleForFree":false}
+    </script>
+
+
+
+
+    
+
+
+<script type="module" src="https://stscpextprdwestus001.blob.core.windows.net/assets/sk/js/ads.C-_kAIFb.js"></script>
+
+</body>
+
+</html>
